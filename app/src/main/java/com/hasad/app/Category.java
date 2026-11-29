@@ -33,4 +33,9 @@ public class Category {
     public int getItemsInCart() {
         return itemsInCart;
     }
+
+    /** True when the user already added items of this category to the cart. */
+    public boolean hasItemsInCart() {
+        return itemsInCart > 0;
+    }
 }

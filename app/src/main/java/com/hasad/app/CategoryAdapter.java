@@ -67,7 +67,7 @@ public class CategoryAdapter extends RecyclerView.Adapter<CategoryAdapter.Catego
                     Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
             textItemsCount.setText(styled);
 
-            if (category.getItemsInCart() > 0) {
+            if (category.hasItemsInCart()) {
                 textInCart.setVisibility(View.VISIBLE);
                 textInCart.setText(itemView.getContext()
                         .getString(R.string.items_in_cart, category.getItemsInCart()));

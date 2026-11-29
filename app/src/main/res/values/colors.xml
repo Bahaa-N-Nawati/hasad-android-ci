@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#007F6A</color>
+    <color name="gradient_top">#0C8C77</color>
+    <color name="gradient_bottom">#075E4D</color>
+    <color name="glow">#3AD29F</color>
+    <color name="screen_bg">#F9F9F9</color>
+    <color name="hint">#B4B4BE</color>
+    <color name="input_text">#242134</color>
+    <color name="text_dark">#382F2F</color>
+    <color name="text_muted">#9B9B9B</color>
+    <color name="off_white">#FAFAFA</color>
+    <color name="white">#FFFFFF</color>
+    <color name="bubble">#36F5F5F7</color>
+    <color name="cloud">#EFEFF4</color>
+</resources>

@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/screen_bg">
+
+    <!-- Light clouds behind the form -->
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="159dp"
+        android:layout_marginTop="214dp"
+        android:alpha="0.62"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_cloud_1" />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="-29dp"
+        android:layout_marginTop="298dp"
+        android:alpha="0.62"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_cloud_2" />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end"
+        android:layout_marginTop="298dp"
+        android:layout_marginEnd="-40dp"
+        android:alpha="0.62"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_cloud_3" />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="-71dp"
+        android:layout_marginTop="632dp"
+        android:alpha="0.62"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_cloud_3" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Header -->
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="195dp"
+                android:background="@drawable/bg_header"
+                android:elevation="6dp"
+                android:paddingStart="30dp"
+                android:paddingEnd="30dp">
+
+                <TextView
+                    style="@style/Text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="58dp"
+                    android:text="@string/sign_up_title"
+                    android:textSize="18sp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom"
+                    android:layout_marginBottom="16dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/Text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/welcome_back"
+                        android:textSize="30sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        style="@style/Text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="@string/type_username_password"
+                        android:textSize="15sp" />
+                </LinearLayout>
+            </FrameLayout>
+
+            <!-- Form -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="30dp"
+                android:paddingTop="31dp"
+                android:paddingEnd="30dp"
+                android:paddingBottom="24dp">
+
+                <EditText
+                    android:id="@+id/inputFirstName"
+                    style="@style/Input"
+                    android:autofillHints="personGivenName"
+                    android:background="@drawable/bg_input_pill"
+                    android:elevation="2dp"
+                    android:hint="@string/hint_first_name"
+                    android:inputType="textPersonName"
+                    android:paddingStart="21dp" />
+
+                <EditText
+                    android:id="@+id/inputLastName"
+                    style="@style/Input"
+                    android:layout_marginTop="30dp"
+                    android:autofillHints="personFamilyName"
+                    android:hint="@string/hint_last_name"
+                    android:inputType="textPersonName" />
+
+                <EditText
+                    android:id="@+id/inputEmail"
+                    style="@style/Input"
+                    android:layout_marginTop="30dp"
+                    android:autofillHints="emailAddress"
+                    android:hint="@string/hint_email"
+                    android:inputType="textEmailAddress" />
+
+                <EditText
+                    android:id="@+id/inputPassword"
+                    style="@style/Input"
+                    android:layout_marginTop="39dp"
+                    android:autofillHints="password"
+                    android:hint="@string/hint_password"
+                    android:inputType="textPassword" />
+
+                <!-- Button with the soft glow underneath -->
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="64dp"
+                    android:layout_marginTop="80dp">
+
+                    <View
+                        android:layout_width="220dp"
+                        android:layout_height="16dp"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginTop="46dp"
+                        android:background="@drawable/bg_glow_green" />
+
+                    <Button
+                        android:id="@+id/buttonSignUp"
+                        style="@style/PillButton"
+                        android:background="@drawable/bg_button_primary"
+                        android:text="@string/sign_up"
+                        android:textColor="@color/white"
+                        android:textSize="16sp" />
+                </FrameLayout>
+
+                <TextView
+                    android:id="@+id/textSignIn"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="20dp"
+                    android:fontFamily="sans-serif"
+                    android:padding="6dp"
+                    android:textColor="@color/text_muted"
+                    android:textSize="14sp" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+</FrameLayout>

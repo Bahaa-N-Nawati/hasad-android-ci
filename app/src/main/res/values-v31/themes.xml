@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Android 12+ shows a system splash first: make it the same green so it blends into ours -->
+    <style name="Theme.Hasad.Splash">
+        <item name="android:statusBarColor">@color/gradient_top</item>
+        <item name="android:navigationBarColor">@color/gradient_bottom</item>
+        <item name="android:windowSplashScreenBackground">@color/gradient_top</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@android:color/transparent</item>
+    </style>
+</resources>

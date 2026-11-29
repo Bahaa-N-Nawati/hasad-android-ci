@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hasad</string>
+    <string name="logo_app">Logo App</string>
+    <string name="shop_food_delivery">Shop Food Delivery</string>
+    <string name="sign_up_title">SIGN UP</string>
+    <string name="welcome_back">Welcome back!</string>
+    <string name="type_username_password">Type your username &amp; password</string>
+    <string name="hint_first_name">Enter your first name</string>
+    <string name="hint_last_name">Enter your last name</string>
+    <string name="hint_email">Enter your email</string>
+    <string name="hint_password">Enter your password</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="new_user">"New user? "</string>
+    <string name="sign_in">SignIn</string>
+    <string name="finish">Finish!</string>
+    <string name="start_browsing">You Can start Now\nbrowsing our app</string>
+    <string name="get_start">Get Start</string>
+    <string name="categories">Categories</string>
+    <string name="cart">Cart</string>
+    <string name="start_from">Start from 15 SR</string>
+    <string name="more_than_items">more than\n%1$d items</string>
+    <string name="items_in_cart">%1$d item on the cart</string>
+</resources>

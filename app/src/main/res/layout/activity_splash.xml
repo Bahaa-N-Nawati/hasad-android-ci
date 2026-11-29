@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_splash_gradient">
+
+    <!-- Background decoration -->
+    <View
+        android:layout_width="76dp"
+        android:layout_height="76dp"
+        android:layout_marginStart="-38dp"
+        android:layout_marginTop="26dp"
+        android:background="@drawable/bg_bubble" />
+
+    <View
+        android:layout_width="174dp"
+        android:layout_height="174dp"
+        android:layout_gravity="bottom|start"
+        android:layout_marginStart="-87dp"
+        android:layout_marginBottom="-42dp"
+        android:background="@drawable/bg_bubble" />
+
+    <View
+        android:layout_width="33dp"
+        android:layout_height="33dp"
+        android:layout_gravity="bottom|start"
+        android:layout_marginStart="196dp"
+        android:layout_marginBottom="186dp"
+        android:alpha="0.7"
+        android:background="@drawable/bg_bubble" />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="154dp"
+        android:layout_marginTop="85dp"
+        android:alpha="0.21"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_cloud_1" />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="59dp"
+        android:layout_marginTop="117dp"
+        android:alpha="0.21"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_cloud_2" />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end"
+        android:layout_marginTop="169dp"
+        android:layout_marginEnd="-30dp"
+        android:alpha="0.21"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_cloud_3" />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="38dp"
+        android:layout_marginTop="256dp"
+        android:alpha="0.21"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_cloud_2" />
+
+    <!-- Logo -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <TextView
+            style="@style/Text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-light"
+            android:letterSpacing="0.05"
+            android:text="@string/logo_app"
+            android:textSize="31sp" />
+
+        <TextView
+            style="@style/Text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/shop_food_delivery"
+            android:textSize="18sp" />
+    </LinearLayout>
+
+</FrameLayout>

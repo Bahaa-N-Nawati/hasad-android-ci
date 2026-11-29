@@ -16,10 +16,25 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
+    buildTypes {
+        debug {
+            // Lets AGP create a JaCoCo coverage report for the unit tests.
+            enableUnitTestCoverage = true
+        }
+    }
+
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
     }
+}
+
+// The pipeline calls "jacocoTestReport"; AGP's built-in JaCoCo task does the work.
+// Report: app/build/reports/coverage/test/debug/ (index.html and report.xml)
+tasks.register("jacocoTestReport") {
+    group = "verification"
+    description = "Creates the JaCoCo coverage report of the debug unit tests."
+    dependsOn("createDebugUnitTestCoverageReport")
 }
 
 dependencies {

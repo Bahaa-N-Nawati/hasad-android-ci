@@ -1,6 +1,6 @@
 # Hasad – Shop Food Delivery (Android)
 
-![Android Shopping App CI](https://github.com/EzzdeenShamaly/hasad-android-ci/actions/workflows/android-ci.yml/badge.svg)
+![Android Shopping App CI](https://github.com/Bahaa-N-Nawati/hasad-android-ci/actions/workflows/android-ci.yml/badge.svg)
 
 Hasad is a small Android shopping app written in **Java and XML**. It has a splash screen, a sign-up form, a "Finish!" screen and a list of food categories (fish, vegetables, meat) with the number of items in the cart.
 
